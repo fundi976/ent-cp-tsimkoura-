@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#146b77">
+<title>Messagerie – CP Tsimkoura</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,sans-serif;
+  background:#f3f8fa;
+  color:#163244;
+}
+header{
+  background:#146b77;
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+header img{
+  width:85px;
+  border-radius:18px;
+}
+main{
+  max-width:650px;
+  margin:20px auto;
+  padding:15px;
+}
+.card{
+  background:white;
+  border:1px solid #dce8eb;
+  border-radius:18px;
+  padding:22px;
+  margin-bottom:18px;
+}
+button,.btn{
+  display:block;
+  width:100%;
+  background:#146b77;
+  color:white;
+  padding:15px;
+  border:0;
+  border-radius:12px;
+  font-size:17px;
+  font-weight:bold;
+  margin:12px 0;
+  cursor:pointer;
+  text-decoration:none;
+  text-align:center;
+}
+.notice{
+  background:#fff3d6;
+  padding:15px;
+  border-radius:12px;
+  line-height:1.5;
+}
+.hidden{display:none}
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="icon-192.png" alt="CP Tsimkoura">
+<h1>✉️ Messagerie</h1>
+<p>Ma classe de CP – Tsimkoura</p>
+</header>
+
+<main>
+
+<p class="notice">
+<strong>Version de démonstration</strong><br>
+La messagerie est en préparation.
+Aucun message réel ne peut être envoyé.
+</p>
+
+<section class="card">
+<h2>👨‍👩‍👧 Espace parents</h2>
+<p>Communiquer avec l'enseignant de votre enfant.</p>
+
+<button onclick="ouvrir('parents')">
+Accéder à l'espace parents
+</button>
+</section>
+
+<section id="parents" class="card hidden">
+<h2>Bienvenue aux parents</h2>
+
+<button onclick="demo()">
+✉️ Écrire un message
+</button>
+
+<button onclick="demo()">
+📅 Signaler une absence
+</button>
+
+<button onclick="demo()">
+🤝 Demander un rendez-vous
+</button>
+
+<button onclick="demo()">
+📩 Consulter mes messages
+</button>
+</section>
+
+<section class="card">
+<h2>👨‍🏫 Espace enseignant</h2>
+<p>Gérer les échanges avec les familles.</p>
+
+<button onclick="ouvrir('enseignant')">
+Accéder à l'espace enseignant
+</button>
+</section>
+
+<section id="enseignant" class="card hidden">
+<h2>Tableau de bord</h2>
+
+<button onclick="demo()">
+📥 Messages reçus
+</button>
+
+<button onclick="demo()">
+📢 Information collective
+</button>
+
+<button onclick="demo()">
+👥 Gestion des comptes parents
+</button>
+</section>
+
+<a class="btn" href="./index.html">
+🏠 Retour à l'accueil
+</a>
+
+</main>
+
+<footer>
+CP Tsimkoura – Messagerie en développement
+</footer>
+
+<script>
+function ouvrir(id){
+  document.getElementById('parents')
+    .classList.add('hidden');
+
+  document.getElementById('enseignant')
+    .classList.add('hidden');
+
+  const espace=document.getElementById(id);
+  espace.classList.remove('hidden');
+  espace.scrollIntoView({behavior:'smooth'});
+}
+
+function demo(){
+  alert("Fonctionnalité en préparation. Aucun message ne sera envoyé.");
+}
+</script>
+
+</body>
+</html>
